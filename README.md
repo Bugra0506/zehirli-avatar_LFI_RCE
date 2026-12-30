@@ -4,7 +4,6 @@
 ----------------------------------------------------------------
 HAZIRLAYAN : Bugra0506
 PLATFORM   : Kali Linux (Apache2, PHP 8.x)
-REPO       : github.com/Bugra0506/zehirli-avatar_LFI_RCE
 ----------------------------------------------------------------
 
 ### 1. PROJE ÖZETİ
