@@ -8,7 +8,7 @@ REPO       : github.com/Bugra0506/zehirli-avatar_LFI_RCE
 TARİH      : 30/12/2026
 ----------------------------------------------------------------
 
-### 1. PROJE KAPANİŞ ÖZETİ
+### 1. PROJE ÖZETİ
 
 Bu laboratuvar serisi, PHP tabanlı web uygulamalarında Local File Inclusion (LFI)
 zafiyetinin Remote Code Execution (RCE) seviyesine nasıl evrilebileceğinin tam
